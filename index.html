@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karthikeyan D, embedded systems portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Karthikeyan D, an electrical and electronics engineering student. It lists embedded, IoT and AI projects with GitHub links and has a small smart helmet simulator. Styled like a green circuit board.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3ef;--ink:#10291f;--mute:#4a6156;--board:#0d4b36;--silk:#f2f6f1;--copper:#a9561c;--line:#c3d3c9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1612;--ink:#e3eee7;--mute:#9db5a9;--board:#103d2e;--silk:#f2f6f1;--copper:#e59a5b;--line:#274438}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1612;--ink:#e3eee7;--mute:#9db5a9;--board:#103d2e;--silk:#f2f6f1;--copper:#e59a5b;--line:#274438}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif}
+a{color:var(--copper);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.w{max-width:960px;margin:auto;padding:0 22px}
+header{background:var(--board);color:var(--silk);padding:28px 0 56px}
+header a{color:var(--silk)}
+nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-end;font-size:15px}
+h1{font-size:clamp(2.6rem,9vw,5.6rem);line-height:1;font-stretch:115%;font-weight:800;margin:56px 0 18px}
+header p{max-width:56ch;font-size:1.15rem}
+.sim{margin-top:40px;border:2px solid #e59a5b;border-radius:14px;padding:20px}
+.sim button{font:600 15px Archivo,sans-serif;background:transparent;color:var(--silk);border:2px solid var(--silk);border-radius:40px;padding:9px 18px;margin:12px 8px 0 0;cursor:pointer}
+.sim button[aria-pressed="true"]{background:var(--silk);color:#0d4b36}
+output{display:block;margin-top:16px;min-height:3.2em}
+h2{font-size:1.9rem;font-stretch:112%;margin:64px 0 8px}
+article{border-top:2px solid var(--line);padding:24px 0;display:grid;grid-template-columns:1fr 2fr;gap:8px 32px}
+h3{font-size:1.2rem;line-height:1.35}
+.t{color:var(--mute);font-size:15px;margin:6px 0}
+dl{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:12px 32px;margin-top:18px}
+dt{font-weight:700}
+footer{margin-top:72px;background:var(--board);color:var(--silk);padding:40px 0}
+footer a{color:var(--silk);margin-right:22px}
+@media(max-width:640px){article,dl{grid-template-columns:1fr}dd{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Karthikeyan D</h1>
+<p>Electrical and electronics engineering student at VIT Chennai. I work on embedded systems, IoT, AI for smart systems, and robotics and automation.</p>
+<div class="sim">
+<strong>Try my smart helmet’s logic</strong><br>
+<button id="c" aria-pressed="false">Simulate a crash</button><button id="a" aria-pressed="false">Simulate alcohol detected</button>
+<output id="o" aria-live="polite"></output>
+</div>
+</div></header>
+<main class="w">
+<h2 id="projects">Projects</h2>
+<div id="list"></div>
+<h2 id="skills">Skills</h2>
+<dl>
+<dt>Hardware</dt><dd>ESP32, ESP32-S3, Raspberry Pi Pico, MPU6050, BME280, GPS, LoRa, MQ3</dd>
+<dt>Design</dt><dd>KiCad schematics and PCB design, FPGA-based triage logic</dd>
+<dt>Software</dt><dd>C, C++, Python, HTML5 Canvas, WebSockets</dd>
+<dt>AI</dt><dd>TinyML, Random Forest classification, local LLMs with Ollama and Qwen 2.5</dd>
+<dt>Training</dt><dd>Drone development certification programme, Reliance Foundation Skilling Academy</dd>
+</dl>
+</main>
+<footer id="contact"><div class="w">
+<p style="margin-bottom:14px">Based in Chennai, Tamil Nadu. Get in touch or see my code:</p>
+<a href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/Karthikeyan-code-byte" target="_blank" rel="noopener">GitHub</a>
+</div></footer>
+<script>
+const P=[
+["SAGE: edge AI health monitor","SAGE-Sih-project","A Smart India Hackathon project. An FPGA sorts physiological readings into stable, risk or critical, and wakes an ESP32-S3 Random Forest model only when needed. It runs on the device with no cloud.","FPGA, ESP32-S3, C"],
+["Smart helmet safety system","smart-helmet-system","Detects crashes and sends the location to emergency contacts by SMS through a phone app. An alcohol sensor cuts off the ignition (shown with an LED in the demo).","ESP32, MPU6050, MQ3, C++"],
+["Smart helmet PCB","PCB-for-smart-helmet-project","Custom board design connecting the helmet’s controller, motion sensor, GPS, alcohol sensor and relay.","KiCad"],
+["Hybrid underwater communication","TinyML-based-Hybrid-underwater-communication-system-using-Acoustic-and-Optical-Li-Fi-Communication-","A proposed system where TinyML chooses between acoustic links for urgent or murky conditions and optical Li-Fi for large data.","TinyML, acoustics, Li-Fi"],
+["CanSat avionics (in progress)","","An avionics board built around a Raspberry Pi Pico H with environmental and motion sensors, GPS, LoRa radio and microSD logging.","Pico H, LoRa, KiCad"],
+["AI email assistant","AI-email-summarizer","Summarises Gmail, ranks priority and pulls out deadlines using a language model running locally.","Python, Gmail API, Ollama"],
+["Motion-controlled tennis","virtual-tennis-game","A browser tennis game where tilting an ESP32 controller moves the paddle in real time.","ESP32, MPU6050, WebSockets"]];
+document.getElementById('list').innerHTML=P.map(([n,r,d,t])=>`<article><div><h3>${n}</h3><p class="t">${t}</p></div><div><p>${d}</p>${r?`<a href="https://github.com/Karthikeyan-code-byte/${r}" target="_blank" rel="noopener">View code on GitHub</a>`:''}</div></article>`).join('');
+const c=document.getElementById('c'),a=document.getElementById('a'),o=document.getElementById('o');
+function draw(){const x=c.getAttribute('aria-pressed')==='true',y=a.getAttribute('aria-pressed')==='true';
+o.textContent=(x?'MPU6050 detects a crash, ESP32 alerts the phone, SMS with GPS location goes out. ':'No crash detected. ')+(y?'MQ3 is over the limit, so the relay turns the engine off.':'Alcohol level is fine, engine can run.')}
+[c,a].forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');draw()});draw();
+</script>
+</body>
+</html>
