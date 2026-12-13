@@ -43,6 +43,19 @@ button{font:600 15px Archivo,sans-serif;background:var(--card);color:var(--ink);
 button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 output{display:block;margin-top:14px;min-height:3.2em}
 footer{margin-top:72px;background:#0d4b36;color:#f2f6f1;padding:44px 0}
+header{position:relative;overflow:hidden;padding:90px 0;background:radial-gradient(circle at 80% 30%,#1c8a62 0,transparent 45%),radial-gradient(circle at 10% 100%,#7a4318 0,transparent 40%),#08291e}
+header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:34px 34px}
+header .w{position:relative}
+header svg{filter:drop-shadow(0 0 22px #e59a5b66);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.b{transition:transform .2s,box-shadow .2s}
+.b:hover{transform:translateY(-3px);box-shadow:0 8px 24px #e59a5b66}
+.b.f{background:#ffb477;border-color:#ffb477;color:#10201a}
+.c{transition:transform .25s,box-shadow .25s,border-color .25s}
+article.c:hover{transform:translateY(-6px);border-color:var(--copper);box-shadow:0 14px 34px #0d4b3640}
+article.c{border-top:4px solid var(--copper)}
+h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:var(--copper);margin-top:8px}
+@media(prefers-reduced-motion:reduce){header svg{animation:none}.b,.c{transition:none}}
 @media(max-width:760px){header .w{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.p{animation:none}}
 </style>
@@ -53,7 +66,7 @@ footer{margin-top:72px;background:#0d4b36;color:#f2f6f1;padding:44px 0}
 <div>
 <h1>Building smart embedded systems</h1>
 <p>I’m Karthikeyan D, an electronics and communication engineering student at VIT Chennai, exploring embedded systems, robotics and chip design.</p>
-<a class="b f" href="#projects">View projects</a><a class="b" href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<a class="b f" href="#projects">View projects</a><a class="b" href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener">Connect on LinkedIn</a><a class="b" href="https://github.com/Karthikeyan-code-byte?tab=repositories" target="_blank" rel="noopener">View my project repos on GitHub</a>
 </div>
 <svg viewBox="0 0 320 300" role="img" aria-label="Microcontroller chip with signals running along circuit traces">
 <g id="t" fill="none" stroke="#6fae91" stroke-width="3">
