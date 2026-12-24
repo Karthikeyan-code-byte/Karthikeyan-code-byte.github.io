@@ -1,123 +1,361 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Karthikeyan D, embedded systems portfolio</title>
-<meta name="claude:search" content="Personal portfolio of Karthikeyan D, an electronics and communication engineering student. It shows projects with block diagrams, an experience timeline, skills and a smart helmet simulator, styled like a circuit board.">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#f1f5f2;--card:#fff;--ink:#10291f;--mute:#4a6156;--copper:#a9561c;--line:#c9d8ce;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1612;--card:#11201a;--ink:#e3eee7;--mute:#9db5a9;--copper:#e59a5b;--line:#274438}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1612;--card:#11201a;--ink:#e3eee7;--mute:#9db5a9;--copper:#e59a5b;--line:#274438}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif}
-a{color:var(--copper);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
-.w{max-width:1040px;margin:auto;padding:0 22px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:#0a3b2a;padding:14px 0}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0a3b2a;z-index:12}
-nav .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-nav a{color:#f2f6f1;text-decoration:none;margin-right:18px;font-size:15px}
-header{background:#0d4b36;color:#f2f6f1;padding:64px 0}
-header .w{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
-h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.05;font-stretch:112%;margin-bottom:18px}
-.b{display:inline-block;margin:24px 10px 0 0;padding:11px 22px;border-radius:8px;border:2px solid #f2f6f1;color:#f2f6f1;font-weight:700;text-decoration:none}
-.b.f{background:#f2f6f1;color:#0d4b36}
-svg{max-width:100%;height:auto}
-.p{stroke-dasharray:14 190;animation:r 3s linear infinite}
-@keyframes r{to{stroke-dashoffset:-204}}
-h2{font-size:1.9rem;font-stretch:112%;margin:72px 0 22px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
-.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-h3{font-size:1.18rem;line-height:1.35;margin-bottom:8px}
-.f3{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:16px 0;font-size:13px;font-weight:700}
-.f3 span{border:2px solid var(--copper);border-radius:6px;padding:4px 9px}
-.f3 i{width:18px;height:2px;background:var(--copper)}
-.tl{list-style:none;padding:0;border-left:3px solid var(--copper)}
-.tl li{position:relative;padding:0 0 24px 26px}
-.tl li::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--copper)}
-small{display:block;color:var(--mute);font-size:14px}
-button{font:600 15px Archivo,sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--copper);border-radius:8px;padding:9px 16px;margin:12px 8px 0 0;cursor:pointer}
-button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-output{display:block;margin-top:14px;min-height:3.2em}
-footer{margin-top:72px;background:#0d4b36;color:#f2f6f1;padding:44px 0}
-header{position:relative;overflow:hidden;padding:90px 0;background:radial-gradient(circle at 80% 30%,#1c8a62 0,transparent 45%),radial-gradient(circle at 10% 100%,#7a4318 0,transparent 40%),#08291e}
-header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:34px 34px}
-header .w{position:relative}
-header svg{filter:drop-shadow(0 0 22px #e59a5b66);animation:fl 6s ease-in-out infinite}
-@keyframes fl{50%{transform:translateY(-12px)}}
-.b{transition:transform .2s,box-shadow .2s}
-.b:hover{transform:translateY(-3px);box-shadow:0 8px 24px #e59a5b66}
-.b.f{background:#ffb477;border-color:#ffb477;color:#10201a}
-.c{transition:transform .25s,box-shadow .25s,border-color .25s}
-article.c:hover{transform:translateY(-6px);border-color:var(--copper);box-shadow:0 14px 34px #0d4b3640}
-article.c{border-top:4px solid var(--copper)}
-h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:var(--copper);margin-top:8px}
-@media(prefers-reduced-motion:reduce){header svg{animation:none}.b,.c{transition:none}}
-@media(max-width:760px){header .w{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.p{animation:none}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241b16">
+  <meta name="description" content="Portfolio of Karthikeyan D, an Electronics and Communication Engineering student working across embedded systems, Edge AI, PCB design and real-world hardware-software integration.">
+  <meta property="og:title" content="Karthikeyan D | Embedded Systems Portfolio">
+  <meta property="og:description" content="ECE student at VIT Chennai exploring embedded systems, Edge AI and communication technologies.">
+  <meta property="og:type" content="website">
+  <title>Karthikeyan D | Embedded Systems & Edge AI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav aria-label="Main"><div class="w"><a href="#top"><b>Karthikeyan D</b></a><div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
-<header id="top"><div class="w">
-<div>
-<h1>Building smart embedded systems</h1>
-<p>I’m Karthikeyan D, an electronics and communication engineering student at VIT Chennai, exploring embedded systems, robotics and chip design.</p>
-<a class="b f" href="#projects">View projects</a><a class="b" href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener">Connect on LinkedIn</a><a class="b" href="https://github.com/Karthikeyan-code-byte?tab=repositories" target="_blank" rel="noopener">View my project repos on GitHub</a>
-</div>
-<svg viewBox="0 0 320 300" role="img" aria-label="Microcontroller chip with signals running along circuit traces">
-<g id="t" fill="none" stroke="#6fae91" stroke-width="3">
-<path d="M110 120H70L40 90V30"/><path d="M110 150H20"/><path d="M110 180H70L40 210V270"/><path d="M210 120H250L280 90V30"/><path d="M210 150H300"/><path d="M210 180H250L280 210V270"/><path d="M160 100V20"/><path d="M160 200V280"/></g>
-<g fill="none" stroke="#ffb477" stroke-width="4" stroke-linecap="round">
-<path class="p" d="M40 30V90L70 120H110"/><path class="p" d="M160 100V20"/><path class="p" d="M210 150H300"/><path class="p" d="M210 180H250L280 210V270"/><path class="p" d="M20 150H110"/></g>
-<g fill="#e59a5b"><circle cx="40" cy="30" r="8"/><circle cx="20" cy="150" r="8"/><circle cx="40" cy="270" r="8"/><circle cx="280" cy="30" r="8"/><circle cx="300" cy="150" r="8"/><circle cx="280" cy="270" r="8"/><circle cx="160" cy="20" r="8"/><circle cx="160" cy="280" r="8"/></g>
-<rect x="105" y="95" width="110" height="110" rx="10" fill="#10201a" stroke="#f2f6f1" stroke-width="3"/>
-<text x="160" y="158" text-anchor="middle" fill="#f2f6f1" font-size="24" font-weight="800">KD</text>
-</svg>
-</div></header>
-<main class="w">
-<h2 id="projects">Projects</h2>
-<div class="g" id="list"></div>
-<h2>Try my smart helmet’s logic</h2>
-<div class="c"><button id="c" aria-pressed="false">Simulate a crash</button><button id="a" aria-pressed="false">Simulate alcohol detected</button><output id="o" aria-live="polite"></output></div>
-<h2 id="experience">Experience</h2>
-<ul class="tl">
-<li><h3>Avionics Engineer, Team Ignition</h3><small>September 2026 to present</small></li>
-<li><h3>Lead of Outreach and Partnerships, IEEE Solid-State Circuits Society</h3><small>VIT Chennai Student Chapter, July 2026 to present (member since September 2025)</small></li>
-<li><h3>Content and design, IoTHINC VIT Chennai</h3><small>December 2025 to present</small></li>
-<li><h3>Research intern, Centre for Smart Grid Technology</h3><small>VIT Chennai, May to July 2026</small></li>
-</ul>
-<div class="g">
-<div class="c"><h3>Education</h3><p>Electronics and Communication Engineering, VIT Chennai</p><small>2025 to 2029</small></div>
-<div class="c"><h3>Achievement</h3><p>NIOT poster presentation finalist</p></div>
-</div>
-<h2 id="skills">Skills and certifications</h2>
-<div class="g">
-<div class="c"><h3>Hardware</h3><p>ESP32, ESP32-S3, Raspberry Pi Pico, MPU6050, BME280, GPS, LoRa, MQ3, KiCad PCB design, FPGA logic</p></div>
-<div class="c"><h3>Software and AI</h3><p>C, C++, Python, MATLAB image processing, WebSockets, TinyML, Random Forest, Ollama</p></div>
-<div class="c"><h3>Certifications</h3><p>Drone developer certification (Reliance Foundation Skilling Academy), MATLAB Image Processing Onramp, Basics of Remote Sensing, GIS and GNSS, Rajya Puraskar</p></div>
-</div>
-</main>
-<footer id="contact"><div class="w">
-<h3>Let’s connect</h3><p>Based in Chennai, Tamil Nadu.</p>
-<a class="b f" href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="https://github.com/Karthikeyan-code-byte" target="_blank" rel="noopener">GitHub</a>
-</div></footer>
-<script>
-const P=[
-["SAGE: edge AI health monitor","SAGE-Sih-project","A Smart India Hackathon project. An FPGA triages physiological readings and wakes an ESP32-S3 model only when there is risk, with no cloud.",["Sensors","FPGA","ESP32-S3 ML"]],
-["Smart helmet safety system","smart-helmet-system","Detects crashes and sends the location to emergency contacts through a phone app. Alcohol detection cuts the ignition (an LED in the demo).",["MPU6050, MQ3","ESP32","SMS, relay"]],
-["Smart helmet PCB","PCB-for-smart-helmet-project","Custom board connecting the helmet’s controller, motion sensor, GPS, alcohol sensor and relay.",["Schematic","KiCad","PCB"]],
-["Hybrid underwater communication","TinyML-based-Hybrid-underwater-communication-system-using-Acoustic-and-Optical-Li-Fi-Communication-","A proposed system where TinyML picks acoustic links for urgent or murky conditions and optical Li-Fi for large data.",["Sensor node","TinyML","Acoustic or Li-Fi"]],
-["CanSat avionics (in progress)","","An avionics board with environmental and motion sensors, GPS, LoRa radio and microSD logging.",["Sensors","Pico H","LoRa"]],
-["AI email assistant","AI-email-summarizer","Summarises Gmail, ranks priority and pulls out deadlines with a language model running locally.",["Gmail","Qwen 2.5","Report"]],
-["Motion-controlled tennis","virtual-tennis-game","Tilting an ESP32 controller moves the paddle in a browser game in real time.",["MPU6050","ESP32","Browser"]]];
-document.getElementById('list').innerHTML=P.map(([n,r,d,f])=>`<article class="c"><h3>${n}</h3><div class="f3" aria-label="Signal flow: ${f.join(', then ')}"><span>${f.join('</span><i></i><span>')}</span></div><p>${d}</p>${r?`<a href="https://github.com/Karthikeyan-code-byte/${r}" target="_blank" rel="noopener">View code on GitHub</a>`:''}</article>`).join('');
-const c=document.getElementById('c'),a=document.getElementById('a'),o=document.getElementById('o'),on=b=>b.getAttribute('aria-pressed')==='true';
-function draw(){o.textContent=(on(c)?'Crash detected: the ESP32 alerts the phone and an SMS with GPS location goes out. ':'No crash detected. ')+(on(a)?'Alcohol over the limit: the relay turns the engine off.':'Alcohol level is fine, engine can run.')}
-[c,a].forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',!on(b));draw()});draw();
-</script>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="cinematic-intro" role="dialog" aria-modal="true" aria-label="Portfolio introduction">
+    <div class="intro-ambient" aria-hidden="true"></div>
+    <div class="intro-shelf" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="intro-content">
+      <p class="intro-kicker">A Personal Library</p>
+      <p class="intro-name">Karthikeyan D</p>
+      <div class="intro-rule"></div>
+      <p class="intro-title">Hardware · Software · Intelligence</p>
+    </div>
+    <button class="intro-skip" type="button">Skip intro <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Karthikeyan D, back to top">
+        <span class="brand-mark" aria-hidden="true">KD</span>
+        <span class="brand-name">Karthikeyan D</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="library-shelf library-shelf-left" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="library-shelf library-shelf-right" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="reading-lamp" aria-hidden="true"><span class="lamp-shade"></span><span class="lamp-stem"></span></div>
+      <div class="hero-grid container">
+        <div class="hero-copy reveal-hero">
+          <p class="eyebrow"><span></span> ECE Student · VIT Chennai</p>
+          <h1 id="hero-title">Building the bridge between <strong>hardware</strong> and <strong>intelligence.</strong></h1>
+          <p class="hero-intro">I work across electronics and software, exploring embedded systems, Edge AI and real-world integrations.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <div class="portrait-stage reveal-hero" aria-label="Portrait of Karthikeyan D">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img src="assets/images/profile.jpg" alt="Karthikeyan D standing by an electronics setup" width="900" height="1200">
+          </div>
+          <div class="portrait-label">
+            <span>Embedded</span>
+            <span>Systems</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-rail" aria-hidden="true">
+        <span>01</span>
+        <div></div>
+        <span>Hardware × Software × AI</span>
+      </div>
+    </section>
+
+    <section class="section section-light" id="about" aria-labelledby="about-title">
+      <div class="container section-grid">
+        <header class="section-heading reveal">
+          <p class="section-index">01 / ABOUT</p>
+          <h2 id="about-title">Curious by nature.<br><span>Technical by purpose.</span></h2>
+        </header>
+        <div class="about-copy reveal">
+          <p class="lead">I am interested in making hardware more intelligent and connecting it with practical software systems.</p>
+          <p>Currently pursuing Electronics and Communication Engineering at VIT Chennai, I am learning core embedded systems and strengthening my knowledge in machine learning and AI. I am also exploring PCB design, antenna design and wireless communications.</p>
+          <p>My goal is to build real-world systems where embedded hardware, communication technologies and Edge AI work together.</p>
+          <div class="focus-tags" aria-label="Areas of interest">
+            <span>Embedded systems</span>
+            <span>Edge AI</span>
+            <span>Communication</span>
+            <span>ML / AI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-heading section-heading-row">
+          <div>
+            <p class="section-index">02 / EDUCATION</p>
+            <h2 id="education-title">Learning <span>the fundamentals.</span></h2>
+          </div>
+          <p class="heading-note">Academic and independent learning</p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-card stagger-card">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <p class="timeline-period">Current</p>
+            <h3>Bachelor of Technology in Electronics and Communication Engineering</h3>
+            <p class="timeline-place">VIT Chennai</p>
+            <div class="metric"><strong>9.27</strong><span>Current CGPA</span></div>
+          </article>
+          <article class="timeline-card stagger-card">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <p class="timeline-period">In parallel</p>
+            <h3>Machine Learning Specialization</h3>
+            <p class="timeline-place">Coursera · Andrew Ng</p>
+            <p>Building knowledge in machine learning alongside my undergraduate studies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-heading section-heading-row">
+          <div>
+            <p class="section-index">03 / SKILLS</p>
+            <h2 id="skills-title">A multidisciplinary <span>toolkit.</span></h2>
+          </div>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-panel stagger-card">
+            <div class="skill-number">01</div>
+            <h3>Embedded &amp; Electronics</h3>
+            <ul>
+              <li>PCB design</li>
+              <li>Antenna design</li>
+              <li>Hardware-software integration</li>
+              <li>Embedded AI</li>
+            </ul>
+          </article>
+          <article class="skill-panel stagger-card">
+            <div class="skill-number">02</div>
+            <h3>Programming</h3>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>Vibe coding</li>
+            </ul>
+          </article>
+          <article class="skill-panel stagger-card">
+            <div class="skill-number">03</div>
+            <h3>Design &amp; Communication</h3>
+            <ul>
+              <li>Poster design</li>
+              <li>Public speaking</li>
+              <li>Communication</li>
+              <li>Interdisciplinary collaboration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-heading section-heading-row">
+          <div>
+            <p class="section-index">04 / PROJECTS</p>
+            <h2 id="projects-title">Selected <span>work.</span></h2>
+          </div>
+          <p class="heading-note">Project details can be expanded later</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project-card project-cyan stagger-card">
+            <div class="project-art" aria-hidden="true">
+              <div class="helmet-mark"><span></span></div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Embedded hardware</p>
+              <h3>Smart Helmet</h3>
+              <div class="project-details" id="project-smart-helmet-details">
+                <dl>
+                  <div><dt>Description</dt><dd>To be added</dd></div>
+                  <div><dt>Contribution</dt><dd>To be added</dd></div>
+                </dl>
+              </div>
+              <div class="project-footer">
+                <span class="project-status">Links coming soon</span>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-smart-helmet-details">Details <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-copper stagger-card">
+            <div class="project-art" aria-hidden="true">
+              <div class="bot-mark"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">AI · Messaging</p>
+              <h3>AI Email Summarizer</h3>
+              <div class="project-details" id="project-email-details">
+                <dl>
+                  <div><dt>Description</dt><dd>To be added</dd></div>
+                  <div><dt>Contribution</dt><dd>To be added</dd></div>
+                </dl>
+              </div>
+              <div class="project-footer">
+                <span class="project-status">Links coming soon</span>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-email-details">Details <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-blue stagger-card">
+            <div class="project-art" aria-hidden="true">
+              <div class="iot-mark"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Internet of Things</p>
+              <h3>Sage-IoT</h3>
+              <div class="project-details" id="project-sage-details">
+                <dl>
+                  <div><dt>Description</dt><dd>To be added</dd></div>
+                  <div><dt>Contribution</dt><dd>To be added</dd></div>
+                </dl>
+              </div>
+              <div class="project-footer">
+                <span class="project-status">Links coming soon</span>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-sage-details">Details <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-silver stagger-card">
+            <div class="project-art" aria-hidden="true">
+              <div class="pcb-mark"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">PCB design</p>
+              <h3>PCB for the Smart Helmet</h3>
+              <div class="project-details" id="project-pcb-details">
+                <dl>
+                  <div><dt>Description</dt><dd>To be added</dd></div>
+                  <div><dt>Contribution</dt><dd>To be added</dd></div>
+                </dl>
+              </div>
+              <div class="project-footer">
+                <span class="project-status">Links coming soon</span>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-pcb-details">Details <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-green stagger-card">
+            <div class="project-art" aria-hidden="true">
+              <div class="cansat-mark"><span></span></div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Avionics · Systems</p>
+              <h3>Cansat Avionics</h3>
+              <div class="project-details" id="project-cansat-details">
+                <dl>
+                  <div><dt>Description</dt><dd>To be added</dd></div>
+                  <div><dt>Contribution</dt><dd>To be added</dd></div>
+                </dl>
+              </div>
+              <div class="project-footer">
+                <span class="project-status">Links coming soon</span>
+                <button class="project-toggle" type="button" aria-expanded="false" aria-controls="project-cansat-details">Details <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="experience" aria-labelledby="experience-title">
+      <div class="container section-grid experience-grid">
+        <header class="section-heading">
+          <p class="section-index">05 / EXPERIENCE</p>
+          <h2 id="experience-title">Beyond the <span>classroom.</span></h2>
+        </header>
+        <div class="experience-list">
+          <article>
+            <span class="experience-type">Internship</span>
+            <h3>Centre for Smart Grid Technology</h3>
+            <p>Completed summer internship</p>
+          </article>
+          <article>
+            <span class="experience-type">Presentation</span>
+            <h3>NIOT Underwater Workshop</h3>
+            <p>Presented my work</p>
+          </article>
+          <article>
+            <span class="experience-type">Competition</span>
+            <h3>Vishwakarma Awards</h3>
+            <p>Qualified through Stage 3</p>
+          </article>
+          <article>
+            <span class="experience-type">Competition</span>
+            <h3>Smart India Hackathon</h3>
+            <p>One of 100 teams selected for Round 2</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-index">06 / CONTACT</p>
+          <h2 id="contact-title">Let’s build something <span>meaningful.</span></h2>
+        </div>
+        <div class="contact-panel">
+          <p>Open to connections, opportunities and conversations about embedded systems, hardware and Edge AI.</p>
+          <a class="contact-email" href="mailto:1512karthi@gmail.com">1512karthi@gmail.com</a>
+          <div class="contact-actions">
+            <button class="button button-primary copy-email" type="button" data-email="1512karthi@gmail.com">Copy email</button>
+            <a class="button button-secondary" href="https://github.com/Karthikeyan-code-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/d-karthi-keyan-24b483363/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <p class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karthikeyan D</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
 </body>
 </html>
